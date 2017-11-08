@@ -4,7 +4,7 @@
 **Administrador**
 1. Poder eliminar 
 2. Poder editar el precio, la descripción y la imagen 
-Posibilidad crear puntuación de un producto
+3. Posibilidad crear puntuación de un producto
 
 ### Usuario
 1. Poder editar la contraseña, el nombre
@@ -24,5 +24,5 @@ Posibilidad crear puntuación de un producto
 **Cliente**
 1. Ver el producto que más se vende
 2. Ver promociones 
-Ver la puntuación de los productos
+3. Ver la puntuación de los productos
 
