@@ -2,7 +2,7 @@
 ## **Cosas por terminar**
 ### Producto
 **Administrador**
-1. Poder eliminar 
+1. Poder eliminar (Sebastian)
 2. Poder editar el precio, la descripción y la imagen 
 3. Posibilidad crear puntuación de un producto
 
