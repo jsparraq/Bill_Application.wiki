@@ -6,7 +6,7 @@
 2. Posibilidad crear puntuación de un producto
 
 ### Usuario
-1. Poder editar la contraseña, el nombre
+1. Poder editar la contraseña, el nombre(Simon)
 
 ### Factura
 **Empleado**
